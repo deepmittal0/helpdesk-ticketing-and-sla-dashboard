@@ -1,13 +1,19 @@
-# Helpdesk Ticketing and SLA Dashboard
+# Helpdesk SLA Analysis
 
-![Which ticket missed its SLA? Compare response time with the ticket target and report minutes over the limit. ticket: H1   ·   breach minutes: 12](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #38**  
-**Target roles:** Cloud & Technical Support  
-**Suggested stack:** SQL, Power BI
+## Problem and solution
+Calculates SLA breach duration and aggregate compliance from response-time observations.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python sla_analysis.py 72 60
+python -m unittest discover -s tests
+```
+
+## Limitations
+Does not connect to a live helpdesk or calculate business-hour calendars.
+
+All examples are synthetic.
